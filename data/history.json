@@ -1,3 +1,22 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "date": "2026-12-19",
+      "campaignCode": "FD-261219-DEM-WEB",
+      "pillar": "DEMO",
+      "format": "REEL",
+      "serviceId": "web_negocio",
+      "headline": "Mirá cómo trabaja nuestra web para construcción",
+      "assetsUsed": [
+        "gabriel-construcciones.jpg",
+        "cool-raul-hostel.jpg",
+        "fenix-nacimiento.jpg",
+        "fenix-portada-futurista.jpg"
+      ],
+      "igMediaId": "18001189995024873",
+      "fbPostId": "1476538880746962",
+      "permalink": "https://www.instagram.com/reel/DhJYQsROF4y/",
+      "publishedAt": "2026-12-19T22:16:28.520Z"
+    }
+  ]
 }
