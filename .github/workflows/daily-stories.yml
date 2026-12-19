@@ -1,0 +1,59 @@
+name: 3 Historias diarias (IG + FB — Fénix Digital)
+
+on:
+  schedule:
+    # 10:00 ART (13:00 UTC), 14:00 ART (17:00 UTC), 20:30 ART (23:30 UTC)
+    - cron: '0 13 * * *'
+    - cron: '0 17 * * *'
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Modo prueba (false = publica Historia real YA)'
+        type: choice
+        options: ['false', 'true']
+        default: 'false'
+      slot:
+        description: 'Momento del día (AUTO detecta por hora)'
+        type: choice
+        options: ['AUTO', 'MANANA', 'MEDIODIA', 'NOCHE']
+        default: 'AUTO'
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Generar y publicar Historia 9:16
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || (secrets.DRY_RUN || 'false') }}
+          STORY_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot != 'AUTO' && inputs.slot || '' }}
+          TIMEZONE: America/Argentina/Buenos_Aires
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '1535194336345640' }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          PUBLISH_TO_FACEBOOK: 'true'
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          CLOUDINARY_UPLOAD_FOLDER: fenix-digital-bot
+        run: |
+          if [ "$DRY_RUN" = "false" ]; then
+            npm run story:publish
+          else
+            npm run story:preview
+          fi
+      - name: Subir preview como artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fenix-story-${{ github.run_id }}
+          path: output/latest/
+          retention-days: 7

@@ -1,0 +1,35 @@
+name: Radar Diario de Prospectos (Fénix Digital)
+
+on:
+  schedule:
+    # Todos los días a las 09:30 hora Argentina (12:30 UTC)
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prospects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Generar lista diaria de negocios y guiones DM
+        env:
+          TIMEZONE: America/Argentina/Buenos_Aires
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run prospects
+      - name: Guardar data/prospects-today.md en el repo
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "fenix-digital-bot"
+            git config user.email "bot@fenixdigital.local"
+            git add data/prospects-today.md
+            git commit -m "chore(prospects): actualizar radar diario de clientes potenciales"
+            git push
+          fi

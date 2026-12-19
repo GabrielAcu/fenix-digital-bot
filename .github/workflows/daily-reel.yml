@@ -1,0 +1,71 @@
+name: Reel diario (Instagram + Facebook — Fénix Digital)
+
+on:
+  schedule:
+    # 19:00 hora Argentina todos los días (22:00 UTC)
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Modo prueba (false = publica Reel real en IG + FB)'
+        type: choice
+        options: ['false', 'true']
+        default: 'true'
+      pillar:
+        description: 'Pilar comercial'
+        type: choice
+        options: ['AUTO', 'DOLOR', 'DEMO', 'AUTORIDAD', 'IA_BOTS', 'OBJECION', 'CIERRE']
+        default: 'AUTO'
+
+permissions:
+  contents: write
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - name: Instalar FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci
+      - name: Generar y publicar Reel en IG + Facebook
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || (secrets.DRY_RUN || 'false') }}
+          FORCE_PILLAR: ${{ github.event_name == 'workflow_dispatch' && inputs.pillar != 'AUTO' && inputs.pillar || '' }}
+          TIMEZONE: America/Argentina/Buenos_Aires
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '1535194336345640' }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          PUBLISH_TO_FACEBOOK: 'true'
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          CLOUDINARY_UPLOAD_FOLDER: fenix-digital-bot
+        run: |
+          if [ "$DRY_RUN" = "false" ]; then
+            npm run publish
+          else
+            npm run preview
+          fi
+      - name: Subir preview como artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fenix-reel-${{ github.run_id }}
+          path: output/latest/
+          retention-days: 14
+      - name: Guardar historial
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "fenix-digital-bot"
+            git config user.email "bot@fenixdigital.local"
+            git add data/history.json
+            git commit -m "chore(bot): registrar publicación en historial"
+            git push
+          fi

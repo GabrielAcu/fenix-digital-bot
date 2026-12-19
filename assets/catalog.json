@@ -1,0 +1,88 @@
+{
+  "assets": [
+    {
+      "file": "fenix-nacimiento.jpg",
+      "type": "photo",
+      "title": "Fénix Digital — Renacer en digital",
+      "tags": ["fenix", "web", "ia", "robot"],
+      "description": "Arte cinematográfico del Fénix de fuego y energía cian desplegando alas."
+    },
+    {
+      "file": "fenix-ecosistema.jpg",
+      "type": "photo",
+      "title": "Ecosistema futurista: Web, Celular, Sistema y Robot IA",
+      "tags": ["fenix", "ia", "robot", "sistema", "web"],
+      "description": "Pantalla web holográfica, celular móvil, dashboard de sistema y robot de IA."
+    },
+    {
+      "file": "fenix-digital-logo.jpg",
+      "type": "photo",
+      "title": "Logo oficial Fénix Digital — Web · Sistemas · IA",
+      "tags": ["fenix", "web", "ia", "sistema"],
+      "description": "Identidad visual oficial de Fénix Digital."
+    },
+    {
+      "file": "barberia-gaston.jpg",
+      "type": "photo",
+      "title": "Caso real: Barbería Gastón — Web y turnos por WhatsApp",
+      "tags": ["web", "barberia", "whatsapp"],
+      "description": "Página web real desarrollada para Barbería Gastón con reservas rápidas por WhatsApp."
+    },
+    {
+      "file": "lo-de-clau.jpg",
+      "type": "photo",
+      "title": "Caso real: Lo de Clau — Catálogo comercial web",
+      "tags": ["catalogo", "comercio", "whatsapp", "web"],
+      "description": "Catálogo web interactivo real con pedidos directos a WhatsApp."
+    },
+    {
+      "file": "cfl-402.jpg",
+      "type": "photo",
+      "title": "Caso real: Sistema privado de gestión CFL 402",
+      "tags": ["sistema", "dashboard", "cfl"],
+      "description": "Sistema web privado con panel de control y gestión a medida."
+    },
+    {
+      "file": "gabriel-construcciones.jpg",
+      "type": "photo",
+      "title": "Caso real: Web profesional para construcción y oficios",
+      "tags": ["web", "oficios", "whatsapp"],
+      "description": "Sitio web de obras y presupuestos directos por WhatsApp."
+    },
+    {
+      "file": "paneles1313.jpg",
+      "type": "photo",
+      "title": "Caso real: Paneles1313 — Catálogo y ventas online",
+      "tags": ["catalogo", "paneles", "comercio", "web"],
+      "description": "Web comercial de catálogo con contacto inmediato."
+    },
+    {
+      "file": "cool-raul-hostel.jpg",
+      "type": "photo",
+      "title": "Caso real: Cool Raul Rock'n Hostel — Web de turismo",
+      "tags": ["web", "hostel", "whatsapp"],
+      "description": "Sitio web interactivo con reservas directas sin comisiones."
+    },
+    {
+      "file": "inakimage.png",
+      "type": "photo",
+      "title": "Caso real: Inakimage — Web audiovisual moderna",
+      "tags": ["web", "comercio"],
+      "description": "Sitio web profesional para marca audiovisual."
+    },
+    {
+      "file": "planisferio-interactivo.png",
+      "type": "photo",
+      "title": "Caso real: Planisferio Interactivo para el aula",
+      "tags": ["educativo", "planisferio"],
+      "description": "Aplicación web educativa interactiva para docentes y alumnos."
+    },
+    {
+      "file": "fenix-portada-futurista.jpg",
+      "type": "photo",
+      "title": "Portada futurista Fénix Digital",
+      "tags": ["fenix", "ia", "robot", "web"],
+      "description": "Escena panorámica futurista de Fénix Digital."
+    }
+  ]
+}

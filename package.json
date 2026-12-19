@@ -1,0 +1,24 @@
+{
+  "name": "fenix-digital-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema inteligente de marketing y publicación diaria (1 Reel + 3 Historias en Instagram y Facebook + Radar Diario de Prospectos) para Fénix Digital (@somosfenixdigital).",
+  "scripts": {
+    "check": "node src/index.js --mode=check",
+    "plan": "node src/index.js --mode=plan",
+    "preview": "node src/index.js --mode=preview",
+    "publish": "node src/index.js --mode=publish",
+    "story:preview": "node src/index.js --mode=story-preview",
+    "story:publish": "node src/index.js --mode=story-publish",
+    "prospects": "node src/index.js --mode=prospects",
+    "insights": "node src/index.js --mode=insights"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "sharp": "^0.34.5"
+  },
+  "optionalDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}
