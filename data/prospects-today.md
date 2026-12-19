@@ -1,55 +1,94 @@
-# Radar Inteligente de Prospectos — Fénix Digital (Sábado 2026-12-19)
+# Radar Inteligente Nacional — Fénix Digital (Sábado 2026-12-19)
 
-> **Filtro aplicado hoy:** negocios chicos/medianos reales en **Avellaneda** y **Lanús** que **NO tienen página web propia** (se descartaron automáticamente cadenas grandes como Ender/Mostaza/Grido, nombres genéricos y locales que ya tienen web).
-> **Total escaneados:** 11 locales · **Calificados sin web:** 5 · **Top 5 seleccionados hoy**
+> **Regiones escaneadas hoy:** Mendoza y Gran Mendoza · Mar del Plata y Costa · La Plata y Región *(rotación automática en toda Argentina)*
+> **Criterio estricto:** 100% negocios reales **SIN página web propia**, **NO cadenas**, y **CON enlace directo a su Instagram o WhatsApp** (cero búsquedas de Google, cero links de Maps).
+> **Encontrados con contacto directo:** 13 · **Top 10 listos para contactar en 1 clic:**
 
-## Top 10 negocios reales para contactar HOY
-
-| # | Negocio | Rubro | Zona / Dirección | Score | Por qué es oportunidad | Contacto directo |
-|---|---|---|---|---|---|---|
-| 1 | **Peluquería (lanus oeste)** | Peluquería / Barbería | Avenida 25 de Mayo (Lanús Oeste) | **58/100** | Sin sitio web propio · Comercio local real (no cadena) | [📸 Buscar IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Peluquer%C3%ADa%20(lanus%20oeste)%22%20%22Lan%C3%BAs%20Oeste%22) · [📍 Maps](https://www.google.com/maps/search/?api=1&query=-34.7077698,-58.3966970) |
-| 2 | **Ferretería Laura** | Ferretería / Corralón | Coronel Lynch (Bernal Oeste) | **58/100** | Sin sitio web propio · Comercio local real (no cadena) | [📸 Buscar IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Ferreter%C3%ADa%20Laura%22%20%22Bernal%20Oeste%22) · [📍 Maps](https://www.google.com/maps/search/?api=1&query=-34.7145636,-58.3201235) |
-| 3 | **Pizzeria Nueva Galli** | Pizzería / Comida | Coronel Lacarra 41 (Crucecita) | **58/100** | Sin sitio web propio · Comercio local real (no cadena) | [📸 Buscar IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Pizzeria%20Nueva%20Galli%22%20%22Crucecita%22) · [📍 Maps](https://www.google.com/maps/search/?api=1&query=-34.6694327,-58.3556403) |
-| 4 | **Panadería Confitería** | Panadería / Confitería | Avenida General Roca 240 (Crucecita) | **58/100** | Sin sitio web propio · Comercio local real (no cadena) | [📸 Buscar IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Panader%C3%ADa%20Confiter%C3%ADa%22%20%22Crucecita%22) · [📍 Maps](https://www.google.com/maps/search/?api=1&query=-34.6533282,-58.3620938) |
-| 5 | **Panadería Las Nectarinas** | Panadería / Confitería | General Lafayette (Crucecita) | **58/100** | Sin sitio web propio · Comercio local real (no cadena) | [📸 Buscar IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Panader%C3%ADa%20Las%20Nectarinas%22%20%22Crucecita%22) · [📍 Maps](https://www.google.com/maps/search/?api=1&query=-34.6729352,-58.3570104) |
+| # | Negocio | Rubro | Ciudad | Score | Contacto directo (1 clic) |
+|---|---|---|---|---|---|
+| 1 | **Estilo Smash Aristides** | Gastronomía / Comida | Mendoza | **90/100** | [📸 @mibarriohamburgueseria](https://www.instagram.com/mibarriohamburgueseria/) · [📲 WhatsApp ya redactado](https://wa.me/5492615545968?text=%C2%A1Hola%20gente%20de%20Estilo%20Smash%20Aristides!%20Vi%20su%20negocio%20en%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 2 | **Royal India** | Gastronomía / Comida | Mendoza | **90/100** | [📸 @royalindiamendoza](https://www.instagram.com/royalindiamendoza/) · [📲 WhatsApp ya redactado](https://wa.me/5492615669451?text=%C2%A1Hola%20gente%20de%20Royal%20India!%20Vi%20su%20negocio%20en%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 3 | **Erina Estilista** | Barbería / Estética | Mendoza y Gran Mendoza | **90/100** | [📸 @erinaestilista](https://www.instagram.com/erinaestilista/) · [📲 WhatsApp ya redactado](https://wa.me/5492615659717?text=%C2%A1Hola%20gente%20de%20Erina%20Estilista!%20Vi%20su%20negocio%20en%20Mendoza%20y%20Gran%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Barber%C3%ADa%20Gast%C3%B3n%20(web%20con%20turnos%20por%20WhatsApp)%20pensado%20para%20tomar%20turnos%20online%20directo%20por%20WhatsApp.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 4 | **blanchellases** | Barbería / Estética | Mendoza y Gran Mendoza | **90/100** | [📸 @blanchellashes](https://www.instagram.com/blanchellashes/) · [📲 WhatsApp ya redactado](https://wa.me/5492612737843?text=%C2%A1Hola%20gente%20de%20blanchellases!%20Vi%20su%20negocio%20en%20Mendoza%20y%20Gran%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Barber%C3%ADa%20Gast%C3%B3n%20(web%20con%20turnos%20por%20WhatsApp)%20pensado%20para%20tomar%20turnos%20online%20directo%20por%20WhatsApp.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 5 | **Neumáticos Nelson** | Negocio / Servicios | Mar del Plata | **90/100** | [📸 @neumaticosnelson](https://www.instagram.com/neumaticosnelson/) · [📲 WhatsApp ya redactado](https://wa.me/5492236366549?text=%C2%A1Hola%20gente%20de%20Neum%C3%A1ticos%20Nelson!%20Vi%20su%20negocio%20en%20Mar%20del%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 6 | **Bulder** | Tienda / Indumentaria | Mar del Plata y Costa | **90/100** | [📸 @bulder_outdoor](https://www.instagram.com/bulder_outdoor/) · [📲 WhatsApp ya redactado](https://wa.me/5492234860390?text=%C2%A1Hola%20gente%20de%20Bulder!%20Vi%20su%20negocio%20en%20Mar%20del%20Plata%20y%20Costa%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20cat%C3%A1logo%20web%20m%C3%B3vil%20con%20carrito%20a%20WhatsApp%20pensado%20para%20dejar%20de%20pasar%20precios%20uno%20por%20uno%20y%20vender%20todo%20el%20d%C3%ADa.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 7 | **La Mantequeria 13** | Gastronomía / Comida | La Plata | **90/100** | [📸 @lamantequeria_13](https://www.instagram.com/lamantequeria_13/) · [📲 WhatsApp ya redactado](https://wa.me/5492215952638?text=%C2%A1Hola%20gente%20de%20La%20Mantequeria%2013!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 8 | **SWING** | Negocio / Servicios | La Plata y Región | **90/100** | [📸 @swing.laplata](https://www.instagram.com/swing.laplata/) · [📲 WhatsApp ya redactado](https://wa.me/5492214894241?text=%C2%A1Hola%20gente%20de%20SWING!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20Regi%C3%B3n%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 9 | **Copy 6** | Negocio / Servicios | La Plata | **90/100** | [📸 @copyseis](https://www.instagram.com/copyseis/) · [📲 WhatsApp ya redactado](https://wa.me/5492214828467?text=%C2%A1Hola%20gente%20de%20Copy%206!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.) |
+| 10 | **ZOE Estética Peluquería Capacitación** | Barbería / Estética | Godoy Cruz | **78/100** | [📸 @zoeimagenes](https://www.instagram.com/zoeimagenes/) |
 
 ---
 
-## Mensajes personalizados listos (1 por negocio)
+## Mensajes personalizados (1 clic en WhatsApp o copiar para DM de Instagram)
 
-### 1. Peluquería (lanus oeste) — Peluquería / Barbería (Lanús Oeste)
-- **Diagnóstico:** Sin sitio web propio · Comercio local real (no cadena)
-- **Acción rápida:** [Ver en IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Peluquer%C3%ADa%20(lanus%20oeste)%22%20%22Lan%C3%BAs%20Oeste%22) · [Ver en Maps](https://www.google.com/maps/search/?api=1&query=-34.7077698,-58.3966970)
+### 1. Estilo Smash Aristides (Gastronomía / Comida — Mendoza)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@mibarriohamburgueseria) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @mibarriohamburgueseria](https://www.instagram.com/mibarriohamburgueseria/) · [Abrir WhatsApp ya redactado](https://wa.me/5492615545968?text=%C2%A1Hola%20gente%20de%20Estilo%20Smash%20Aristides!%20Vi%20su%20negocio%20en%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
 ```text
-¡Hola gente de Peluquería (lanus oeste)! Vi su local en Lanús Oeste y noté que todavía no tienen página web propia. Hace poco armé Barbería Gastón (web con turnos directos por WhatsApp) pensado para mostrar servicios y tomar turnos directo por WhatsApp. Si les sirve les paso el ejemplo (https://somosfenixdigital.vercel.app) sin compromiso para que lo chusmeen.
+¡Hola gente de Estilo Smash Aristides! Vi su negocio en Mendoza y noté que todavía no tienen página web propia. Hace poco armé Lo de Clau (catálogo interactivo a WhatsApp) pensado para recibir pedidos armados por WhatsApp sin comisiones de apps. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
 ```
 
-### 2. Ferretería Laura — Ferretería / Corralón (Bernal Oeste)
-- **Diagnóstico:** Sin sitio web propio · Comercio local real (no cadena)
-- **Acción rápida:** [Ver en IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Ferreter%C3%ADa%20Laura%22%20%22Bernal%20Oeste%22) · [Ver en Maps](https://www.google.com/maps/search/?api=1&query=-34.7145636,-58.3201235)
+### 2. Royal India (Gastronomía / Comida — Mendoza)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@royalindiamendoza) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @royalindiamendoza](https://www.instagram.com/royalindiamendoza/) · [Abrir WhatsApp ya redactado](https://wa.me/5492615669451?text=%C2%A1Hola%20gente%20de%20Royal%20India!%20Vi%20su%20negocio%20en%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
 ```text
-¡Hola gente de Ferretería Laura! Vi su local en Bernal Oeste y noté que todavía no tienen página web propia. Hace poco armé Paneles1313 y Gabriel Construcciones (catálogo y presupuestos por WhatsApp) pensado para mostrar catálogo de productos y recibir consultas calificadas. Si les sirve les paso el ejemplo (https://somosfenixdigital.vercel.app) sin compromiso para que lo chusmeen.
+¡Hola gente de Royal India! Vi su negocio en Mendoza y noté que todavía no tienen página web propia. Hace poco armé Lo de Clau (catálogo interactivo a WhatsApp) pensado para recibir pedidos armados por WhatsApp sin comisiones de apps. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
 ```
 
-### 3. Pizzeria Nueva Galli — Pizzería / Comida (Crucecita)
-- **Diagnóstico:** Sin sitio web propio · Comercio local real (no cadena)
-- **Acción rápida:** [Ver en IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Pizzeria%20Nueva%20Galli%22%20%22Crucecita%22) · [Ver en Maps](https://www.google.com/maps/search/?api=1&query=-34.6694327,-58.3556403)
+### 3. Erina Estilista (Barbería / Estética — Mendoza y Gran Mendoza)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@erinaestilista) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @erinaestilista](https://www.instagram.com/erinaestilista/) · [Abrir WhatsApp ya redactado](https://wa.me/5492615659717?text=%C2%A1Hola%20gente%20de%20Erina%20Estilista!%20Vi%20su%20negocio%20en%20Mendoza%20y%20Gran%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Barber%C3%ADa%20Gast%C3%B3n%20(web%20con%20turnos%20por%20WhatsApp)%20pensado%20para%20tomar%20turnos%20online%20directo%20por%20WhatsApp.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
 ```text
-¡Hola gente de Pizzeria Nueva Galli! Vi su local en Crucecita y noté que todavía no tienen página web propia. Hace poco armé Lo de Clau (catálogo interactivo con pedidos armados a WhatsApp) pensado para recibir pedidos armados por WhatsApp sin pagar comisiones de apps. Si les sirve les paso el ejemplo (https://somosfenixdigital.vercel.app) sin compromiso para que lo chusmeen.
+¡Hola gente de Erina Estilista! Vi su negocio en Mendoza y Gran Mendoza y noté que todavía no tienen página web propia. Hace poco armé Barbería Gastón (web con turnos por WhatsApp) pensado para tomar turnos online directo por WhatsApp. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
 ```
 
-### 4. Panadería Confitería — Panadería / Confitería (Crucecita)
-- **Diagnóstico:** Sin sitio web propio · Comercio local real (no cadena)
-- **Acción rápida:** [Ver en IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Panader%C3%ADa%20Confiter%C3%ADa%22%20%22Crucecita%22) · [Ver en Maps](https://www.google.com/maps/search/?api=1&query=-34.6533282,-58.3620938)
+### 4. blanchellases (Barbería / Estética — Mendoza y Gran Mendoza)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@blanchellashes) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @blanchellashes](https://www.instagram.com/blanchellashes/) · [Abrir WhatsApp ya redactado](https://wa.me/5492612737843?text=%C2%A1Hola%20gente%20de%20blanchellases!%20Vi%20su%20negocio%20en%20Mendoza%20y%20Gran%20Mendoza%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Barber%C3%ADa%20Gast%C3%B3n%20(web%20con%20turnos%20por%20WhatsApp)%20pensado%20para%20tomar%20turnos%20online%20directo%20por%20WhatsApp.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
 ```text
-¡Hola gente de Panadería Confitería! Vi su local en Crucecita y noté que todavía no tienen página web propia. Hace poco armé catálogo web móvil con pedidos de tortas/catering a WhatsApp pensado para recibir encargos de tortas y mesas dulces directo por WhatsApp. Si les sirve les paso el ejemplo (https://somosfenixdigital.vercel.app) sin compromiso para que lo chusmeen.
+¡Hola gente de blanchellases! Vi su negocio en Mendoza y Gran Mendoza y noté que todavía no tienen página web propia. Hace poco armé Barbería Gastón (web con turnos por WhatsApp) pensado para tomar turnos online directo por WhatsApp. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
 ```
 
-### 5. Panadería Las Nectarinas — Panadería / Confitería (Crucecita)
-- **Diagnóstico:** Sin sitio web propio · Comercio local real (no cadena)
-- **Acción rápida:** [Ver en IG](https://www.google.com/search?q=site%3Ainstagram.com%20%22Panader%C3%ADa%20Las%20Nectarinas%22%20%22Crucecita%22) · [Ver en Maps](https://www.google.com/maps/search/?api=1&query=-34.6729352,-58.3570104)
+### 5. Neumáticos Nelson (Negocio / Servicios — Mar del Plata)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@neumaticosnelson) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @neumaticosnelson](https://www.instagram.com/neumaticosnelson/) · [Abrir WhatsApp ya redactado](https://wa.me/5492236366549?text=%C2%A1Hola%20gente%20de%20Neum%C3%A1ticos%20Nelson!%20Vi%20su%20negocio%20en%20Mar%20del%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
 ```text
-¡Hola gente de Panadería Las Nectarinas! Vi su local en Crucecita y noté que todavía no tienen página web propia. Hace poco armé catálogo web móvil con pedidos de tortas/catering a WhatsApp pensado para recibir encargos de tortas y mesas dulces directo por WhatsApp. Si les sirve les paso el ejemplo (https://somosfenixdigital.vercel.app) sin compromiso para que lo chusmeen.
+¡Hola gente de Neumáticos Nelson! Vi su negocio en Mar del Plata y noté que todavía no tienen página web propia. Hace poco armé web profesional orientada a ventas por WhatsApp pensado para destacar en Google y recibir consultas todos los días. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
 ```
 
-_Generado por fenix-digital-bot el 19/12/2026, 05:31:37._
+### 6. Bulder (Tienda / Indumentaria — Mar del Plata y Costa)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@bulder_outdoor) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @bulder_outdoor](https://www.instagram.com/bulder_outdoor/) · [Abrir WhatsApp ya redactado](https://wa.me/5492234860390?text=%C2%A1Hola%20gente%20de%20Bulder!%20Vi%20su%20negocio%20en%20Mar%20del%20Plata%20y%20Costa%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20cat%C3%A1logo%20web%20m%C3%B3vil%20con%20carrito%20a%20WhatsApp%20pensado%20para%20dejar%20de%20pasar%20precios%20uno%20por%20uno%20y%20vender%20todo%20el%20d%C3%ADa.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
+```text
+¡Hola gente de Bulder! Vi su negocio en Mar del Plata y Costa y noté que todavía no tienen página web propia. Hace poco armé catálogo web móvil con carrito a WhatsApp pensado para dejar de pasar precios uno por uno y vender todo el día. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
+```
+
+### 7. La Mantequeria 13 (Gastronomía / Comida — La Plata)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@lamantequeria_13) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @lamantequeria_13](https://www.instagram.com/lamantequeria_13/) · [Abrir WhatsApp ya redactado](https://wa.me/5492215952638?text=%C2%A1Hola%20gente%20de%20La%20Mantequeria%2013!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20Lo%20de%20Clau%20(cat%C3%A1logo%20interactivo%20a%20WhatsApp)%20pensado%20para%20recibir%20pedidos%20armados%20por%20WhatsApp%20sin%20comisiones%20de%20apps.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
+```text
+¡Hola gente de La Mantequeria 13! Vi su negocio en La Plata y noté que todavía no tienen página web propia. Hace poco armé Lo de Clau (catálogo interactivo a WhatsApp) pensado para recibir pedidos armados por WhatsApp sin comisiones de apps. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
+```
+
+### 8. SWING (Negocio / Servicios — La Plata y Región)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@swing.laplata) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @swing.laplata](https://www.instagram.com/swing.laplata/) · [Abrir WhatsApp ya redactado](https://wa.me/5492214894241?text=%C2%A1Hola%20gente%20de%20SWING!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20Regi%C3%B3n%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
+```text
+¡Hola gente de SWING! Vi su negocio en La Plata y Región y noté que todavía no tienen página web propia. Hace poco armé web profesional orientada a ventas por WhatsApp pensado para destacar en Google y recibir consultas todos los días. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
+```
+
+### 9. Copy 6 (Negocio / Servicios — La Plata)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@copyseis) · WhatsApp directo disponible
+- **Ir directo:** [Abrir Instagram @copyseis](https://www.instagram.com/copyseis/) · [Abrir WhatsApp ya redactado](https://wa.me/5492214828467?text=%C2%A1Hola%20gente%20de%20Copy%206!%20Vi%20su%20negocio%20en%20La%20Plata%20y%20not%C3%A9%20que%20todav%C3%ADa%20no%20tienen%20p%C3%A1gina%20web%20propia.%20Hace%20poco%20arm%C3%A9%20web%20profesional%20orientada%20a%20ventas%20por%20WhatsApp%20pensado%20para%20destacar%20en%20Google%20y%20recibir%20consultas%20todos%20los%20d%C3%ADas.%20Si%20les%20sirve%20les%20paso%20el%20link%20(https%3A%2F%2Fsomosfenixdigital.vercel.app)%20sin%20compromiso%20para%20que%20lo%20vean.)
+```text
+¡Hola gente de Copy 6! Vi su negocio en La Plata y noté que todavía no tienen página web propia. Hace poco armé web profesional orientada a ventas por WhatsApp pensado para destacar en Google y recibir consultas todos los días. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
+```
+
+### 10. ZOE Estética Peluquería Capacitación (Barbería / Estética — Godoy Cruz)
+- **Por qué califica:** Sin sitio web propio · Instagram verificado (@zoeimagenes)
+- **Ir directo:** [Abrir Instagram @zoeimagenes](https://www.instagram.com/zoeimagenes/)
+```text
+¡Hola gente de ZOE Estética Peluquería Capacitación! Vi su negocio en Godoy Cruz y noté que todavía no tienen página web propia. Hace poco armé Barbería Gastón (web con turnos por WhatsApp) pensado para tomar turnos online directo por WhatsApp. Si les sirve les paso el link (https://somosfenixdigital.vercel.app) sin compromiso para que lo vean.
+```
+
+_Generado por fenix-digital-bot el 19/12/2026, 05:57:19._
