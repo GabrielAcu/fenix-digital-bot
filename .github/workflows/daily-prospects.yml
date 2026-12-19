@@ -1,9 +1,6 @@
-name: Radar Diario de Prospectos (Fénix Digital)
+name: Radar de Prospectos (desactivado — solo manual)
 
 on:
-  schedule:
-    # Todos los días a las 09:30 hora Argentina (12:30 UTC)
-    - cron: '30 12 * * *'
   workflow_dispatch:
 
 permissions:
