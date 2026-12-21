@@ -242,9 +242,9 @@ export async function renderReelOverlayPng({ scene, accent, index, total, outPat
   <defs>
     <linearGradient id="rBot" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#03050e" stop-opacity="0"/>
-      <stop offset="44%" stop-color="#03050e" stop-opacity="0.62"/>
-      <stop offset="76%" stop-color="#03050e" stop-opacity="0.94"/>
-      <stop offset="100%" stop-color="#03050e" stop-opacity="0.99"/>
+      <stop offset="56%" stop-color="#03050e" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#03050e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#03050e" stop-opacity="0.95"/>
     </linearGradient>
     <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ff5a1f"/>
@@ -253,18 +253,23 @@ export async function renderReelOverlayPng({ scene, accent, index, total, outPat
     </linearGradient>
   </defs>
   <rect width="${W}" height="${H}" fill="url(#rBot)"/>
-  <rect x="64" y="130" width="8" height="46" rx="4" fill="url(#fg)"/>
-  <text x="88" y="164" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="28" font-weight="900" fill="#ffffff">FÉNIX DIGITAL</text>
-  <text x="${W - 64}" y="164" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#00d4ff" text-anchor="end">${index + 1}/${total}</text>
 
-  <rect x="64" y="${badgeY}" width="${badgeW}" height="48" rx="24" fill="${accent || '#ff5a1f'}"/>
-  <text x="${64 + badgeW / 2}" y="${badgeY + 32}" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="21" font-weight="900" fill="#03050e" text-anchor="middle">${esc(badge.toUpperCase())}</text>
+  <!-- Cabecera con píldora oscura para que siempre se lea perfecto sobre cualquier fondo -->
+  <rect x="48" y="114" width="330" height="72" rx="36" fill="#03050e" fill-opacity="0.78" stroke="url(#fg)" stroke-width="2.5"/>
+  <rect x="74" y="128" width="8" height="44" rx="4" fill="url(#fg)"/>
+  <text x="98" y="161" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="28" font-weight="900" fill="#ffffff">FÉNIX DIGITAL</text>
+
+  <rect x="${W - 156}" y="118" width="108" height="60" rx="30" fill="#03050e" fill-opacity="0.78" stroke="#00d4ff" stroke-width="2"/>
+  <text x="${W - 102}" y="157" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="25" font-weight="900" fill="#00d4ff" text-anchor="middle">${index + 1}/${total}</text>
+
+  <rect x="64" y="${badgeY}" width="${badgeW}" height="52" rx="26" fill="${accent || '#ff5a1f'}"/>
+  <text x="${64 + badgeW / 2}" y="${badgeY + 35}" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="22" font-weight="900" fill="#03050e" text-anchor="middle">${esc(badge.toUpperCase())}</text>
 
   ${renderLinesSvg(headlineLines, { x: 64, yStart: titleY, lineHeight: 86, fontSize: 72, fill: '#ffffff', weight: 900 })}
-  ${renderLinesSvg(subLines, { x: 64, yStart: subY, lineHeight: 42, fontSize: 32, fill: '#e2e8f0', weight: 600 })}
+  ${renderLinesSvg(subLines, { x: 64, yStart: subY, lineHeight: 42, fontSize: 32, fill: '#f1f5f9', weight: 700 })}
 
   <line x1="64" y1="${footerY - 14}" x2="${W - 64}" y2="${footerY - 14}" stroke="url(#fg)" stroke-width="3"/>
-  <text x="64" y="${footerY + 32}" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="25" font-weight="800" fill="#facc15">WhatsApp ${esc(BRAND.whatsappDisplay)}</text>
+  <text x="64" y="${footerY + 32}" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="26" font-weight="800" fill="#facc15">WhatsApp ${esc(BRAND.whatsappDisplay)}</text>
   <text x="${W - 64}" y="${footerY + 32}" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#00d4ff" text-anchor="end">${esc(BRAND.instagramHandle)}</text>
 </svg>`.trim();
 

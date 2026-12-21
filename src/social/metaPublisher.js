@@ -75,6 +75,7 @@ export async function publishReelEverywhere({ brief, videoFile }) {
     video_url: uploaded.url,
     caption: brief.caption,
     share_to_feed: 'true',
+    thumb_offset: '1500',
   });
   await waitForContainerReady(container.id);
   const igPub = await graphPost(`${igUserId}/media_publish`, { creation_id: container.id });
