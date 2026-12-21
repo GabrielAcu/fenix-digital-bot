@@ -1,9 +1,6 @@
-name: Reel diario (Instagram + Facebook — Fénix Digital)
+name: Reel diario (PAUSADO — solo manual)
 
 on:
-  schedule:
-    # 19:00 hora Argentina todos los días (22:00 UTC)
-    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

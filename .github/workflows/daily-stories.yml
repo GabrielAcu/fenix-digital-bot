@@ -1,11 +1,6 @@
-name: 3 Historias diarias (IG + FB — Fénix Digital)
+name: 3 Historias diarias (PAUSADO — solo manual)
 
 on:
-  schedule:
-    # 10:00 ART (13:00 UTC), 14:00 ART (17:00 UTC), 20:30 ART (23:30 UTC)
-    - cron: '0 13 * * *'
-    - cron: '0 17 * * *'
-    - cron: '30 23 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
